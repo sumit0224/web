@@ -1,0 +1,88 @@
+.container {
+    padding: 4rem 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-bottom: 3rem;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--text);
+}
+
+.description {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.meta {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 500;
+    color: var(--primary);
+}
+
+.image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+.section {
+    margin-bottom: 3rem;
+}
+
+.sectionTitle {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+}
+
+.syllabusList {
+    list-style: none;
+    display: grid;
+    gap: 1rem;
+}
+
+.syllabusItem {
+    padding: 1rem;
+    background-color: var(--surface);
+    border-radius: 0.5rem;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.syllabusItem::before {
+    content: '✓';
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+.enrollBtn {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    padding: 1rem 3rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 1.125rem;
+    transition: all 0.2s;
+}
+
+.enrollBtn:hover {
+    background-color: var(--accent-dark);
+    transform: translateY(-2px);
+}
